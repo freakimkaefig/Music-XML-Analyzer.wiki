@@ -39,3 +39,4 @@ Labels dienen der Kategorisierung von Issues. Es lassen sich beliebig viele Labe
 - Mastering Issues - Github Guides ([https://guides.github.com/features/issues/](https://guides.github.com/features/issues/))
 - ZenHub.io - Features ([https://www.zenhub.io/features](https://www.zenhub.io/features))
 - Issues 2.0: The Next Generation ([https://github.com/blog/831-issues-2-0-the-next-generation](https://github.com/blog/831-issues-2-0-the-next-generation))
+- Closing issues via commit - User Documentation (https://help.github.com/articles/closing-issues-via-commit-messages/)
