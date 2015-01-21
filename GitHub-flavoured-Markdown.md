@@ -1,5 +1,5 @@
 ## Text
-GitHub wandelt nicht sofort jeden Zeilenumbruch im Editor auch in einen wirklichen Zeilenumbruch. Während Absätze durch Leerzeilen getrennt werden, wird eine neue Zeile durch Einfügen von zwei Leerzeichen am Ende der Zeile erzwungen.
+GitHub wandelt nicht sofort jeden Zeilenumbruch im Editor auch in einen wirklichen Zeilenumbruch um. Während Absätze durch Leerzeilen getrennt werden, wird eine neue Zeile durch Einfügen von zwei Leerzeichen am Ende der Zeile erzwungen.
 
 ## Code Snippets
 #### Einzeilige Codepassagen
