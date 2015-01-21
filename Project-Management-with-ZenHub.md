@@ -12,3 +12,10 @@ Mit den Milestones werden hier die User Stories realisiert. Sie haben einen Tite
 
 ## Labels
 Labels dienen der Kategorisierung von Issues. Es lassen sich beliebig viele Labels einem Issue zuweisen.
+
+***
+
+#### Nachlese:
+- Mastering Issues - Github Guides ([https://guides.github.com/features/issues/](https://guides.github.com/features/issues/))
+- ZenHub.io - Features ([https://www.zenhub.io/features](https://www.zenhub.io/features))
+- Issues 2.0: The Next Generation ([https://github.com/blog/831-issues-2-0-the-next-generation](https://github.com/blog/831-issues-2-0-the-next-generation))
