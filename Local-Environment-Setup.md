@@ -13,6 +13,7 @@
 - [ ] Dependencies updaten:
   - Im Verzeichnis `PFAD/ZUM/REPOSITORY/src` rechts klicken
   - Im Kontextmenü den Eintrag `Use Composer here` auswählen
+    - Fehlt der Eintrag: Öffnen der Eingabeaufforderung im gleichen Ordner
   - Ausführen von `composer update`
 
 
