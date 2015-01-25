@@ -8,8 +8,8 @@
   - Github for Windows (http://bit.ly/1DpR5NJ)
 - [ ] Repository klonen (`git@github.com:freakimkaefig/Music-XML-Analyzer.git`)
 
-## Composer (https://getcomposer.org/)
-- [ ] Composer herunterladen und installieren
+## Composer
+- [ ] Composer herunterladen und installieren (https://getcomposer.org/)
 - [ ] Dependencies updaten:
   - Im Verzeichnis `PFAD/ZUM/REPOSITORY/src` rechts klicken
   - Im Kontextmenü den Eintrag `Use Composer here` auswählen
