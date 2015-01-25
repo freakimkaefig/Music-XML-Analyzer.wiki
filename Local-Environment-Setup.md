@@ -13,9 +13,9 @@
 - [ ] Dependencies updaten:
   - Im Verzeichnis `PFAD/ZUM/REPOSITORY/src` rechts klicken
   - Im Kontextmenü den Eintrag `Use Composer here` auswählen
-    - Fehlt der Eintrag: Öffnen der Eingabeaufforderung im gleichen Ordner ["SHIFT" + rechts klicken]
+    - Fehlt der Eintrag: Öffnen der Eingabeaufforderung im gleichen Ordner ["SHIFT" + Rechtsklick]
   - Ausführen von `composer update`
-  - Ausführen von 'composer self-update' 
+  - Ausführen von `composer self-update` 
 
 
 ## XAMPP
