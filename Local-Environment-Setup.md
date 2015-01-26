@@ -8,18 +8,8 @@
   - Github for Windows (http://bit.ly/1DpR5NJ)
 - [ ] Repository klonen (`git@github.com:freakimkaefig/Music-XML-Analyzer.git`)
 
-## Composer
-- [ ] Composer herunterladen und installieren (https://getcomposer.org/)
-- [ ] Dependencies updaten:
-  - Im Verzeichnis `PFAD/ZUM/REPOSITORY/src` rechts klicken
-  - Im Kontextmenü den Eintrag `Use Composer here` auswählen
-    - Fehlt der Eintrag: Öffnen der Eingabeaufforderung im gleichen Ordner ["SHIFT" + Rechtsklick]
-  - Ausführen von `composer self-update` 
-  - Ausführen von `composer update`
-
 
 ## XAMPP
-
 - [ ] ggf. XAMPP herunterladen und installieren (http://bit.ly/1Jm3um1)
 - [ ] Anpassung der Hosts-Datei:
   - Dateipfad: "C:\Windows\System32\drivers\etc\hosts"
@@ -39,13 +29,25 @@
     </Directory>
 </VirtualHost>
 ```
-- [ ] Einrichtung einer lokalen Datenbank
+
+## Composer
+- [ ] Composer herunterladen und installieren (https://getcomposer.org/)
+- [ ] Dependencies updaten:
+  - Im Verzeichnis `PFAD/ZUM/REPOSITORY/src` rechts klicken
+  - Im Kontextmenü den Eintrag `Use Composer here` auswählen
+    - Fehlt der Eintrag: Öffnen der Eingabeaufforderung im gleichen Ordner ["SHIFT" + Rechtsklick]
+  - Ausführen von `composer self-update` 
+  - Ausführen von `composer update`
+
+
+## Funktionscheck
+- [ ] XAMPP Control Panel starten
+  - MySQL starten
+  - Einrichtung einer lokalen Datenbank
   - URL: http://localhost/phpmyadmin
   - Datenbankname: `music_xml_analyzer`
   - Benutzer (Standard): `root`
   - Passwort: leer
-- [ ] Funktionscheck:
-  - XAMPP Control Panel starten
   - Apache WebServer starten
   - URL: http://music-xml-analyzer.local
 ![You have arrived.](https://dl.dropboxusercontent.com/u/8633542/wiki/laravel_start.JPG)
