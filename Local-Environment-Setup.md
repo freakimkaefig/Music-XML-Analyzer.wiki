@@ -30,6 +30,8 @@
 </VirtualHost>
 ```
 
+  - Dave sagt: Bei mir hats geholfen, alles andere außer dem obigen aus der vhosts zu entfernen.
+
 ## Composer
 - [ ] Composer herunterladen und installieren (https://getcomposer.org/)
 - [ ] Dependencies updaten:
