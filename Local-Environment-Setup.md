@@ -21,8 +21,8 @@
 ```xml
 <VirtualHost 127.0.0.1>
     ServerName music-xml-analyzer.local
-    DocumentRoot X:/PFAD/ZUM/REPOSITORY/src/public
-    <Directory "X:/PFAD/ZUM/REPOSITORY/src/public">
+    DocumentRoot X:/PFAD/ZUM/REPOSITORY/public
+    <Directory "X:/PFAD/ZUM/REPOSITORY/public">
         Options Indexes FollowSymLinks Includes ExecCGI
         AllowOverride All
         Require all granted
